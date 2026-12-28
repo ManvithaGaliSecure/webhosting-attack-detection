@@ -1,6 +1,6 @@
 # Web Hosting Attack Detection (Patent-Based)
 
-**Patent Number:** 5566676  
+**Patent Number:** 556676  
 **Patentees:** Manvitha Gali & Aditya Mahamkali  
 
 This repository provides a reference implementation of **Claim 4** from the granted patent:  
